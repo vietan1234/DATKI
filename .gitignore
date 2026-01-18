@@ -1,0 +1,11 @@
+.venv/
+outputs/
+runs/
+weights/
+data/
+videos/web_cache/
+*.mp4
+*.pt
+__pycache__/
+*.log
+*.json

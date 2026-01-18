@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+numpy
+pyyaml
+tqdm
+filterpy
+lapx
+streamlit>=1.30.0
+plotly>=5.18.0
+pandas>=2.0.0

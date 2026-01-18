@@ -1,0 +1,18 @@
+video_source: "videos/demo.mp4"
+model_path: "weights/yolov8n.pt"
+device: "auto"
+conf_thres: 0.25
+iou_thres: 0.45
+imgsz: 640
+show: true
+save_video: false
+save_json: false
+output_video: "outputs/videos/detect_out.mp4"
+output_json: "outputs/logs/detect_out.json"
+classes:
+  - person
+  - bicycle
+  - car
+  - motorbike
+  - bus
+  - truck
